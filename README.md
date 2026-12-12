@@ -768,6 +768,7 @@ All the projects added in this project are featured in [fluttergems.dev](https:/
 | hAudiotagger | [Link](https://github.com/Hirdaya-Shrestha/haudiotagger) | Cross-platform audio metadata engine for reading, writing, and managing music tags, album artwork, and audio properties |
 | Hivefy | [Link](https://github.com/Harish-Srinivas-07/hivefy) | Ad-free, offline-ready music streaming app with Spotify-style interface and JioSaavn API |
 | K-19 Player | [Link](https://github.com/ulysg/k19-player) | A nice music player for OpenSubsonic server |
+| Listenjar | [Link](https://github.com/listenjar/app) | A podcast app that plays YouTube too, with chapters, transcripts and a sleep timer |
 | Lyrics 2 | [Link](https://github.com/f-leoni/lyrics2) | A flutter app to search songs' lyrics |
 | Meloplay | [Link](https://github.com/ShokhrukhbekYuldoshev/Meloplay) | Meloplay is a local music player app that plays music from your device built with Flutter. |
 | Mightier Amp | [Link](https://github.com/tuntorius/mightier_amp) | An alternative app for controlling NUX Mighty amps. |
