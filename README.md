@@ -226,6 +226,7 @@ All the projects added in this project are featured in [fluttergems.dev](https:/
 | AppFlowy | [Link](https://github.com/AppFlowy-IO/AppFlowy) | AI collaborative workspace & an open source alternative to Notion. |
 | business_light | [Link](https://github.com/ABDULKARIMALBAIK/business_light) | App providing order management, product cataloguing, payments for small business owners |
 | Call Counter | [Link](https://github.com/webierta/call-counter) | Calling plan consumption management |
+| DoodhHisaab | [Link](https://github.com/kinverylong-ai/doodhisaab) | Offline-first Flutter SQLite WAL and Riverpod rural dairy collection ledger with ESC/POS thermal receipt billing |
 | Flokk | [Link](https://github.com/gskinnerteam/flokk) | A fresh and modern Google Contacts manager that integrates with GitHub and Twitter. |
 | Flow | [Link](https://github.com/linwooddev/flow) | Feature rich event, group and time managment system |
 | Fluffyboard | [Link](https://github.com/y0ngg4n/fluffy_board) | A offline and online Flutter Whiteboard with collaboration Features. Maintained in my free time. Currently demo is offline |
