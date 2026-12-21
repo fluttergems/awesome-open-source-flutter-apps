@@ -865,6 +865,7 @@ All the projects added in this project are featured in [fluttergems.dev](https:/
 | Guerrilla Mail | [Link](https://gitlab.com/theonewiththebraid/guerrilla_mail) | Quickly receive anonymous and temporary mails using Guerrilla Mail. |
 | Kabootar | [Link](https://github.com/royalpinto007/Kabootar) | Offline mesh messenger: chat with no internet, servers, or SIM; over Bluetooth and Wi-Fi |
 | OpenPeerChat-flutter | [Link](https://github.com/AOSSIE-Org/OpenPeerChat-flutter) | Sending/relaying messages to nearby devices until the destination is reached, instead of relying on a central server. |
+| Sennit | [Link](https://github.com/bostrot/sennit) | Messenger with an AI assistant on your own model (to-dos, replies, transcription) and one Matrix inbox for WhatsApp, Signal, Telegram and SMS |
 | Simple Chat UI | [Link](https://github.com/jamalianpour/simplechatui) | Simple chat UI build with flutter |
 | < polycule > | [Link](https://gitlab.com/polycule_client/polycule) | A geeky and efficient [matrix] client for power users |
 | SMS Telebot | [Link](https://github.com/teslor/sms-telebot) | Android app to forward incoming SMS messages to your Telegram bot |
