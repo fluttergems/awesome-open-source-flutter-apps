@@ -655,6 +655,7 @@ All the projects added in this project are featured in [fluttergems.dev](https:/
 | spaced-travel-app   | [Link](https://github.com/nonybrighto/spaced-travel-app)   | Spaced is an animated travel application UI that enables users to find locations and schedule trips. |
 | travel_app          | [Link](https://github.com/Shadow60539/travel_app)          | Travel App |
 | trip-brain-app      | [Link](https://github.com/Pr0nE/trip-brain-app) | Travel app built with Flutter, Go, and gRPC for personalized travel suggestions, rich insights, and offline access. |
+| Velorki | [Link](https://github.com/orkitec/velorki) | Bike route planner and ride recorder with offline routing and turn-by-turn navigation on OpenStreetMap data |
 
 ### Cars & Automobiles
 
