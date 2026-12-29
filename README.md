@@ -396,6 +396,7 @@ All the projects added in this project are featured in [fluttergems.dev](https:/
 | pstube           | [Link](https://github.com/prateekmedia/pstube)             | Watch and download videos without ads |
 | Ruko | [Link](https://github.com/sheeroo/ruko) | Helps clean your camera roll via Swipe to delete or keep photos in a Tinder-style UI |
 | Snap Saver | [Link](https://github.com/nielslee/snapsaver) | A camera app that makes it easier to take photos for selected albums or directories |
+| VPFL | [Link](https://github.com/sudo-muneeb/vpfl) | A modern, open source video player for Linux. Features a polished UI, video library management, subtitle support, playback controls, and resume playback. |
 | Yaga | [Link](https://github.com/vauvenal5/yaga) | Nextcloud Yaga - A Nextcloud first gallery app for Android. |
 
 ### Games & Fun
