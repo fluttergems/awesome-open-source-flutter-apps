@@ -76,6 +76,7 @@ All the projects added in this project are featured in [fluttergems.dev](https:/
 | GitTouch | [Link](https://github.com/pd4d10/git-touch) | An open-source app for GitHub, GitLab, Bitbucket, Gitea, and Gitee, built with Flutter |
 | GSYGitHubApp | [Link](https://github.com/CarGuo/gsy_github_app_flutter) | An open source Github client App that provides a wide variety of functionality |
 | KitX | [Link](https://github.com/crequency/kitx-mobile) | Mobile Client for KitX |
+| Kruftle | [Link](https://github.com/dizitart/kruftle) | Cleans old build folders (target, node_modules, build, .gradle) using each tool's own clean command, with a dry run first. macOS, Windows, Linux |
 | kubenav | [Link](https://github.com/kubenav/kubenav) | kubenav is the navigator for your Kubernetes clusters right in your pocket |
 | Lab+ for GitLab | [Link](https://github.com/thelooter/labplus_for_gitlab) | An App to manage your interactions with your Gitlab Instance from your phone or Desktop |
 | Open Alert Viewer | [Link](https://codeberg.org/leaf-node/open_alert_viewer) | Display server and network alerts from servers running Prometheus, Nagios, Icinga or Zabbix |
