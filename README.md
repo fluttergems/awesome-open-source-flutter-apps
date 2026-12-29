@@ -842,7 +842,6 @@ All the projects added in this project are featured in [fluttergems.dev](https:/
 | Dondurma RSS Reader | [Link](https://github.com/DevOpen-io/dondurma-rss-reader) | A modern RSS/Atom feed reader with offline reading, full-text extraction, OPML import/export, notifications, and cross-platform support |
 | Flews | [Link](https://github.com/jbarr21/flews) | A news client displaying top stories from Hacker News, Reddit's r/AndroidDev, Imgur's most viral, and GitHub top Java repos |
 | fluent-reader-lite | [Link](https://github.com/yang991178/fluent-reader-lite) | Simplistic mobile RSS client built with Flutter             |
-| FlutterNewsApp | [Link](https://github.com/theindianappguy/FlutterNewsApp)| A Flutter news app which utilizes NewsApi Org. |
 | Flux News | [Link](https://github.com/kevincfechtel/fluxnews) | A simple Newsreader for the miniflux backend (https://miniflux.app). |
 | Glider | [Link](https://github.com/mosc/glider) | Glider is an opinionated Hacker News client. Ad-free, open-source, no-nonsense. |
 | Hacki | [Link](https://github.com/Livinglist/Hacki) | A feature-rich Hacker News client. |
