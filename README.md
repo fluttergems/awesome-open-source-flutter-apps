@@ -693,6 +693,7 @@ All the projects added in this project are featured in [fluttergems.dev](https:/
 | freeCodeCamp | [Link](https://github.com/freeCodeCamp/mobile)   | freeCodeCamp's open-source mobile app  |
 | fujiten | [Link](https://github.com/odrevet/fujiten) | Fujiten is a Japanese dictionary application |
 | Fun With Kanji | [Link](https://github.com/krille-chan/fun-with-kanji) | Simple Flutter app to learn Japanese writing systems Hiragana, Katakana and Kanji. |
+| Fynn | [Link](https://github.com/r1shabhsharma05/Fynn) | Offline-first placement interview prep app with 882 questions across 16 sections and 20 companies, answers in simple English and Hinglish. |
 | GPA Calculator | [Link](https://github.com/mllrr96/gpa-calculator) | Helps AUIS students calculate their GPA based on letter grades and credit hours |
 | Graded | [Link](https://github.com/nightdreamgames/graded) | Graded - Grade Tracker |
 | hamfisted | [Link](https://github.com/specht/hamfisted) | With this app you can prepare for the amateur radio exam for classes E and A. Practice all the questions and keep track of your progress. |
