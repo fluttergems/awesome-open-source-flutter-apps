@@ -761,6 +761,7 @@ All the projects added in this project are featured in [fluttergems.dev](https:/
 | DJ Edertech App | [Link](https://gitlab.com/ederson-itabaiana/dj_edertech) | Immerse yourself in the nostalgic beats spanning various music genres |
 | Drip | [Link](https://github.com/spsden/drip) | A Youtube Music client for Desktop. (in Development) |
 | Echo MPD | [Link](https://github.com/rd6260/echo_mpd) | A beautiful, modern, and feature-rich mobile client for Music Player Daemon (MPD) |
+| Exercio | [Link](https://github.com/SamDozer/exercio) | Free, offline guitar practice app with personalized routines, dual timers, a lock-screen metronome, tempo progression, and history. |
 | finamp              | [Link](https://github.com/UnicornsOnLSD/finamp)   | A Jellyfin music client for mobile  |
 | Flutter Music | [Link](https://github.com/o-ifeanyi/musicplayer) | A Flutter music player to play songs (mp3). |
 | Flutter Music Player | [Link](https://github.com/iampawan/Flutter-Music-Player) | Music player with audio plugin to play local music files. |
