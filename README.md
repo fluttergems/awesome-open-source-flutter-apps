@@ -900,6 +900,7 @@ All the projects added in this project are featured in [fluttergems.dev](https:/
 | Fritter | [Link](https://github.com/jonjomckay/fritter) | A privacy-friendly Twitter frontend for mobile devices |
 | Fwitter | [Link](https://github.com/TheAlphamerc/flutter_twitter_clone) | Fully functional Twitter clone built using Flutter, Firebase realtime database and storage |
 | Harpy | [Link](https://github.com/robertodoering/harpy) | A Twitter app built with Flutter |
+| KnowOthers | [Link](https://github.com/Abdelrahman-Moataz/KnowOthers) | Rate and connect with people you know, with nearby discovery and groups, built with Flutter and Firebase. |
 | Librem Social (Beta) | [Link](https://source.puri.sm/liberty/social/multi) | A multi-platform client for Smilodon, with consensual workflows and anti-abuse tools |
 | Resonate       | [Link](https://github.com/AOSSIE-Org/Resonate)         | Clubhouse, but Open Source. A social voice platform. |
 | SkyFeed | [Link](https://github.com/redsolver/skyfeed) | Decentralized SkyDB-based alternative to Twitter, YouTube and Instagram with a native iOS, Android and web app. |
