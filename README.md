@@ -489,6 +489,7 @@ All the projects added in this project are featured in [fluttergems.dev](https:/
 | Sudoku | [Link](https://github.com/thesuncat/sudoku) | FOSS Sudoku |
 | Sudoku (benoitharrault) | [Link](https://git.harrault.fr/android/org.benoitharrault.sudoku) | Sudoku |
 | Sudoku (einsitang) | [Link](https://github.com/einsitang/sudoku-flutter) | An open source Sudoku game. |
+| Super Geidi | [Link](https://github.com/Abdelrahman-Moataz/super-geidi) | A 2D platformer set on an Upper Egyptian farm, with 100 levels, bosses and a shop, built with Flutter and Flame. |
 | super_dash             | [Link](https://github.com/flutter/super_dash)| A multiplatform demo game built using Flutter and Flame |
 | Supermario game | [Link](https://github.com/DaQinShgy/flutter_game) | A Supermario game built using Flame. |
 | Tapit | [Link](https://github.com/webrror/tapit-flutter) | A casual finger battle game. |
