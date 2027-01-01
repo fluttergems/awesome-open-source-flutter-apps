@@ -159,6 +159,7 @@ All the projects added in this project are featured in [fluttergems.dev](https:/
 | Gleec Wallet | [Link](https://github.com/GLEECBTC/gleec-wallet)  | Gleec Wallet App |
 | LocalMonero | [Link](https://github.com/agoradesk-localmonero/agoradesk-app-foss) | Source code for the AgoraDesk/LocalMonero Mobile Applications. Buy or sell Bitcoin without ID verification |
 | Natrium | [Link](https://github.com/appditto/natrium_wallet_flutter) | A Nano cryptocurrency wallet app to manage your Nano funds |
+| Nautilus | [Link](https://github.com/perishllc/nautilus) | A feature-rich wallet for the Nano (XNO) cryptocurrency, with payment requests, contacts and QR payments |
 | Platypus Crypto | [Link](https://github.com/Blakexx/CryptoTracker) | An ad-free cross-platform robust solution for tracking cryptocurrency assets |
 | thirdbank | [Link](https://github.com/aldrinzigmundv/thirdbank) | A free and open-source experimental non-custodial Bitcoin wallet that focuses on simplicity and ease of use. |
 | Trace | [Link](https://github.com/trentpiercy/trace) | Modern crypto portfolio & market explorer |
