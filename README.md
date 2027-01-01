@@ -430,6 +430,7 @@ All the projects added in this project are featured in [fluttergems.dev](https:/
 | Dinosaur Game | [Link](https://github.com/HeveshL/flutter-dinosaur) | A simple chrome dinosaur game. |
 | doddle                 | [Link](https://github.com/NaserElziadna/doddle) | Amazing magical doodle game provide a creative doodle world for you! |
 | Easy Pong | [Link](https://github.com/adeeteya/EasyPong) |  a classic Pong game built using Flutter and the Flame game engine |
+| EggQuest | [Link](https://github.com/Abdelrahman-Moataz/EggFlap-Level-Journey) | A Flappy-style arcade game with 400 levels, chapters, a bird shop and a daily level, built with Flutter. |
 | Egyptian Mouse Pounce | [Link](https://github.com/dozingcat/mousepounce) | Egyptian Rat Screw, a card game in Flutter |
 | Everest | [Link](https://github.com/mwageringel/everest) | A mathematical puzzle game |
 | FaFa Runner | [Link](https://github.com/fafarunner/fafarunner) | Epic adventure RPG game |
