@@ -556,6 +556,7 @@ All the projects added in this project are featured in [fluttergems.dev](https:/
 | DOI to SciHub | [Link](https://gitlab.com/sigmarelax/doi_to_scihub) | Android app for quickly opening Sci-Hub links from the Digital Object Identifier's URL (using Android intents). |
 | Explr | [Link](https://github.com/Project-Easter/Flutter-UI) | Explr provides a platform for users to know what their friends are reading and exchange books with them, along with knowing which book is the talk of the town. |
 | FlutterEbookApp | [Link](https://github.com/JideGuru/FlutterEbookApp) | A simple Flutter app to Read and Download eBooks. |
+| Hams | [Link](https://github.com/Abdelrahman-Moataz/Hams) | Narrated bedtime stories in Egyptian Arabic and English, with six narrator voices, built with Flutter. |
 | LibGen | [Link](https://github.com/manuelvargastapia/libgen_mobile_app) | This is a unoffical mobile client for Library Genesis service.  |
 | Libre Librivox Listener | [Link](https://gitlab.com/libre-librivox-listener/libre-librivox-listener) | Listen to LibriVox audiobooks |
 | Libro | [Link](https://github.com/infiniteoverflow/Libro) | An app to share books with people around us |
